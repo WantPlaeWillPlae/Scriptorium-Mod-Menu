@@ -1,8 +1,8 @@
 --------------------------------------------------------------------
 
-  Scriptorium Mod Menu (v1.3.0)
+  Scriptorium: Mod Menu (v1.3.0)
   
-  Game Scriptorium: Master of Manuscripts (Steam)
+  Game: Scriptorium: Master of Manuscripts (Steam)
   
   By WantPlaeWillPlae (อยากแปลก็แปลแค่นั้น)
   
