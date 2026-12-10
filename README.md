@@ -24,7 +24,8 @@
    <Game Folder>\BepInEx\plugins\ScriptoriumModMenu\
 
 5. Launch the game from Steam, open Options (Settings), and click
-   "Mod Menu" below VSync. Give it a try — have fun!
+   "Mod Menu" below VSync. 
+6. Give it a try — have fun!
 
 
 
@@ -50,5 +51,6 @@
    <โฟลเดอร์เกม>\BepInEx\plugins\ScriptoriumModMenu\
 
 5. เปิดเกมผ่าน Steam เข้าไปที่ Options (ตั้งค่า) แล้วกดปุ่ม "Mod Menu" ใต้ VSync
-   ลองใช้งานดูได้เลย ขอให้สนุกครับ!
+
+6. ลองใช้งานดูได้เลย ขอให้สนุกครับ!
 --------------------------------------------------------------------
